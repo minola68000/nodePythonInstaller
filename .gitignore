@@ -1,0 +1,31 @@
+# インストール時に生成されるディレクトリ（コミット不要）
+node_modules/
+.python-packages/
+
+# IDE / エディタ
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 一時ファイル・環境
+*.log
+.env
+.env.*
+*.tmp
+*.temp
+.cache/
+
+# アーカイブ（配布用 zip 等はコミットしない）
+*.zip
+*.tar.gz
+*.tar.xz
+
+# 退避用フォルダ（必要に応じて残す場合はこの行を削除）
+original/
